@@ -1,5 +1,7 @@
 # KapiPitchSlide
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [KapiPitchSlide na CappySoft.pl](https://cappysoft.pl/2026/12/23/kapipitchslide/)
+
 **Aplikacja: https://app.cappysoft.pl/KapiPitchSlide/**
 
 **Zjeżdżalnia z głosu.** Dziecko śpiewa albo nuci, a na ekranie powstaje zbocze: im wyższy głos, tym wyższa górka. Po linii zjeżdża kapibara na sankach. Tak powstaje pierwszy wykres dziecka: czas biegnie w prawo, wysokość dźwięku w górę.
