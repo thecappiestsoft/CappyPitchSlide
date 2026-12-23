@@ -19,6 +19,6 @@
     brawo: () => [0, 4, 7, 12, 16].forEach((q, i) => ton(U.hz(67 + q), i * .11, .5, .17, 'triangle')), prosze: () => [0, 7].forEach((q, i) => ton(U.hz(69 + q), i * .14, .3, .14, 'triangle')), ojej: () => [4, 0].forEach((q, i) => ton(U.hz(62 + q), i * .16, .3, .13, 'triangle')), dzwonek: () => ton(U.hz(84 + [0, 4, 7, 12][k % 4]) * (D.cicho ? 2 : 1), 0, .7, .12)
   })[n](); };
   /* polecenia czyta głos z komputera; tylko głosy działające bez internetu */
-  D.mow = (t, jez, wl, kto, przerwy) => { const l = g.LEKTOR; if (!l) return false; l.cisza(); return !!wl && l.mow(t, jez, D.glos + .2, kto, przerwy); }; D.mowi = () => !!g.LEKTOR && g.LEKTOR.trwa;
+  D.mow = (t, jez, wl, kto) => { const l = g.LEKTOR; if (!l) return false; l.cisza(); return !!wl && l.mow(t, jez, D.glos + .2, kto); }; D.mowi = () => !!g.LEKTOR && g.LEKTOR.trwa;
   { const e = D.efekt; D.efekt = (n, k) => { if (g.LEKTOR) g.LEKTOR.zajmij({ brawo: 900, prosze: 600, ojej: 600, drzwi: 1300 }[n] || 0); return e(n, k); }; }
 })(window);
