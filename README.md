@@ -1,6 +1,6 @@
 # CappyPitchSlide
 
-🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyPitchSlide na CappySoft.pl](https://cappysoft.pl/2026/12/23/kapipitchslide/)
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyPitchSlide na CappySoft.pl](https://cappysoft.pl/2026/12/23/cappypitchslide/)
 
 **Aplikacja: https://app.cappysoft.pl/CappyPitchSlide/**
 
