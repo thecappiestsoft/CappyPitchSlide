@@ -1,4 +1,4 @@
-/* KapiPitchSlide – rysowanie: krainy, zbocze, linia głosu, sanki i drobiazgi. Wysokość sceny to zawsze 900 jednostek. */
+/* CappyPitchSlide – rysowanie: krainy, zbocze, linia głosu, sanki i drobiazgi. Wysokość sceny to zawsze 900 jednostek. */
 (function (g) {
   const PS = g.PS, KH = g.KH, { ell, p, rr, lin, at, los } = KH.R, INK = KH.INK, { md, kl, mi } = KH.mat, T = Math.PI * 2, H = 900, S = PS.S = {}; S.H = H;
   const Y = S.y = v => 716 - v * 500, V = S.zY = y => kl((716 - y) / 500);

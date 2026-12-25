@@ -1,4 +1,4 @@
-/* KapiPitchSlide – zabawy. Każda: { krok(dt, w), rysuj(c, V, t) }, w = { v: 0–1|null, gl, n }. G to scena z app.js. */
+/* CappyPitchSlide – zabawy. Każda: { krok(dt, w), rysuj(c, V, t) }, w = { v: 0–1|null, gl, n }. G to scena z app.js. */
 (function (g) {
   const PS = g.PS, KH = g.KH, S = PS.S, D = PS.dz, { kl, mi, ea, md } = KH.mat, R = KH.R, { ell, p, rr, lin, at, los } = R, INK = KH.INK, H = 900, Y = S.y, DT = PS.DT, T = PS.tryby = {};
   const sanki = (c, V, s, od, t, o = {}) => S.sanki(c, (s.t - od) * V.pps, Y(s.y) + 16, s.rot, o.s || .82, { t, v: kl(s.v), m: s.lot > .12 ? 'wow' : s.nach || 'smile', rece: s.lot > .12 || o.rece, ...o });

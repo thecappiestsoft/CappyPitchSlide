@@ -1,4 +1,4 @@
-/* KapiPitchSlide – zbocze z próbek głosu i sanki, które po nim jadą. Bez rysowania. */
+/* CappyPitchSlide – zbocze z próbek głosu i sanki, które po nim jadą. Bez rysowania. */
 (function (g) {
   const PS = g.PS = g.PS || {}, DT = PS.DT = 1 / 50, kl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)); PS.PODLOGA = .04;
   PS.Zbocze = class {

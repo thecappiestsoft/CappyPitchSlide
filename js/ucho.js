@@ -1,5 +1,5 @@
 /* Kapi-ucho: wysokość głosu z mikrofonu. Bez zależności. Dźwięk jest tylko mierzony w pamięci: nic nie jest nagrywane ani wysyłane.
-   Ten sam plik jest w KapiPitchSlide i KapiEchoCave. */
+   Ten sam plik jest w CappyPitchSlide i CappyEchoCave. */
 (function (g) {
   const U = g.UCHO = {}, MIN = 85, MAX = 1150;
   const nuta = U.nuta = hz => 69 + 12 * Math.log2(hz / 440), hz = U.hz = n => 440 * Math.pow(2, (n - 69) / 12);

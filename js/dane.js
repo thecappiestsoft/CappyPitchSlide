@@ -1,4 +1,4 @@
-/* KapiPitchSlide – kształty do zaśpiewania, trasy i zagadki. Czysta matematyka: u = 0–1 (czas), wynik 0–1 (wysokość). */
+/* CappyPitchSlide – kształty do zaśpiewania, trasy i zagadki. Czysta matematyka: u = 0–1 (czas), wynik 0–1 (wysokość). */
 (function (g) {
   const PS = g.PS = g.PS || {}, kl = x => Math.min(1, Math.max(0, x)), ea = t => { t = kl(t); return t * t * (3 - 2 * t); }, schody = (n, a, b) => u => a + (b - a) * Math.min(n - 1, Math.floor(u * n)) / (n - 1);
   PS.K = {

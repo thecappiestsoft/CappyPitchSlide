@@ -1,4 +1,4 @@
-/* KapiPitchSlide – dźwięki: nucenie, które dokładnie śledzi linię, i krótkie odgłosy. */
+/* CappyPitchSlide – dźwięki: nucenie, które dokładnie śledzi linię, i krótkie odgłosy. */
 (function (g) {
   const PS = g.PS = g.PS || {}, U = g.UCHO, D = PS.dz = { ctx: null, glos: .7, cicho: false };
   D.start = () => { if (!D.ctx) { const A = g.AudioContext || g.webkitAudioContext; if (!A) return; D.ctx = new A(); D.out = D.ctx.createGain(); D.out.connect(D.ctx.destination); D.ust(D.glos); } if (D.ctx.state === 'suspended') D.ctx.resume(); };
