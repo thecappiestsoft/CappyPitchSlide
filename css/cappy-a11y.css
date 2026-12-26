@@ -42,3 +42,7 @@ main:focus { outline: none; } /* fokus programowy po zmianie ekranu */
 
 /* zły wybór: fokus zostaje na przycisku */
 #dol [aria-disabled="true"] { opacity: .4; cursor: default; }
+
+/* 1.1.1: polecenie lektora także jako napis */
+#napis { position: absolute; top: 12vh; left: 50%; transform: translateX(-50%); width: max-content; max-width: min(46rem, calc(100% - 28px)); padding: .35rem 1rem; border: 3px solid var(--ink); border-radius: 18px; background: #fff; color: var(--ink); font-weight: 700; font-size: clamp(1rem, 2.6vh, 1.5rem); text-align: center; pointer-events: none; }
+@media (max-aspect-ratio: 1/1) { #napis { top: 25vh; } }
